@@ -1,21 +1,29 @@
-import React, { useContext } from 'react'
-import { ShopContext } from '../context/ShopContext'
-import { Link } from 'react-router-dom';
+import React, { useContext } from "react";
+import { ShopContext } from "../context/ShopContext";
+import { Link } from "react-router-dom";
+import "./ProductItem.css";
 
-// Product Card
-const ProductItem = ({id,image,name,price}) => {
-
-    const {currency} = useContext(ShopContext);
+const ProductItem = ({ id, image, name, price }) => {
+  const { currency } = useContext(ShopContext);
 
   return (
-    <Link className='text-gray-700 cursor-pointer' to={`/product/${id}`}>
-        <div className='overflow-hidden'>
-            <img className='hover:scale-110 transition ease-in-out' src={image[0]} alt="" />
-        </div>
-        <p className='pt-3 pb-1 text-sm'>{name}</p>
-        <p className='text-sm font-medium'>{currency}{price}</p>
-    </Link>
-  )
-}
+    <Link className="product-item" to={`/product/${id}`}>
+      <div className="product-image-container">
+        <img
+          className="product-image"
+          src={image[0]}
+          alt={name}
+        />
+      </div>
 
-export default ProductItem
+      <p className="product-name">{name}</p>
+
+      <p className="product-price">
+        {currency}
+        {price}
+      </p>
+    </Link>
+  );
+};
+
+export default ProductItem;

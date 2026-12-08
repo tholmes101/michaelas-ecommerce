@@ -1,0 +1,57 @@
+/* Main Container */
+.best-seller {
+  margin: 40px 0;
+}
+
+/* Header Section */
+.best-seller-header {
+  text-align: center;
+  padding: 32px 0;
+  font-size: 30px;
+}
+
+/* Description */
+.best-seller-description {
+  width: 75%;
+  margin: 0 auto;
+  color: #4b5563;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* Product Grid * use as a codebase */
+.best-seller-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  row-gap: 24px;
+}
+
+/* Small Screens */
+@media (min-width: 640px) {
+  .best-seller-description {
+    font-size: 14px;
+  }
+
+  .best-seller-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Medium Screens */
+@media (min-width: 768px) {
+  .best-seller-description {
+    font-size: 16px;
+  }
+
+  .best-seller-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* Large Screens */
+@media (min-width: 1024px) {
+  .best-seller-grid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}

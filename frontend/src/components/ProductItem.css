@@ -1,0 +1,35 @@
+.product-item {
+  text-decoration: none;
+  color: #374151;
+  cursor: pointer;
+  display: block;
+}
+
+/* Image Container */
+.product-image-container {
+  overflow: hidden;
+}
+
+/* Product Image */
+.product-image {
+  width: 100%;
+  display: block;
+  transition: transform 0.3s ease-in-out;
+}
+
+.product-image:hover {
+  transform: scale(1.1);
+}
+
+/* Product Name */
+.product-name {
+  padding-top: 12px;
+  padding-bottom: 4px;
+  font-size: 14px;
+}
+
+/* Product Price */
+.product-price {
+  font-size: 14px;
+  font-weight: 500;
+}
