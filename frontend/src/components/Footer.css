@@ -1,0 +1,78 @@
+.footer {
+  width: 100%;
+}
+
+/* Main Footer Layout */
+.footer-container {
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
+  margin: 40px 0;
+  margin-top: 160px;
+  font-size: 14px;
+}
+
+/* Desktop Layout */
+@media (min-width: 640px) {
+  .footer-container {
+    display: grid;
+    grid-template-columns: 3fr 1fr 1fr;
+  }
+}
+
+/* Logo */
+.footer-logo {
+  width: 128px;
+  margin-bottom: 20px;
+}
+
+/* Description */
+.footer-description {
+  width: 100%;
+  color: #4b5563;
+  line-height: 1.7;
+}
+
+@media (min-width: 768px) {
+  .footer-description {
+    width: 66.666%;
+  }
+}
+
+/* Section Heading */
+.footer-heading {
+  font-size: 20px;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+/* Lists */
+.footer-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  color: #4b5563;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-list li {
+  cursor: pointer;
+}
+
+.footer-list li:hover {
+  color: #000;
+}
+
+/* Footer Bottom */
+.footer-bottom hr {
+  border: none;
+  border-top: 1px solid #d1d5db;
+}
+
+.copyright {
+  padding: 20px 0;
+  text-align: center;
+  font-size: 14px;
+}
