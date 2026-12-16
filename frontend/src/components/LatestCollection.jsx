@@ -14,7 +14,7 @@ const LatestCollection = () => {
 
   return (
     <div className="latest-collection">
-      <div className="collection-header">
+      <div className="latest-collection-header">
         <Title text1={"LATEST"} text2={"COLLECTIONS"} />
 
         <p className="collection-description">
