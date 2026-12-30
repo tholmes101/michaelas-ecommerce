@@ -9,7 +9,7 @@ const Collection = () => {
   
   // This will get the products from state in ShopContext +
   // This is used to show the products searched for from the search bar.
-  const { products } = useContext(ShopContext);
+  const { products, search, showSearch } = useContext(ShopContext);
 
   const [showFilter, setShowFilter] = useState(false);
   const [filterProducts, setFilterProducts] = useState([]);
@@ -42,6 +42,11 @@ const Collection = () => {
   const applyFilter = () => {
 
     let productsCopy = products.slice();
+
+    //  display the searched products
+    if (showSearch && search) {
+      productsCopy = productsCopy.filter(item => item.name.toLowerCase().includes(search.toLowerCase()))
+    }
 
     if (category.length > 0) {
       productsCopy = productsCopy.filter(item => category.includes(item.category));
@@ -79,7 +84,7 @@ const Collection = () => {
   useEffect(()=> {
     // console.log(category)
     applyFilter()
-  }, [category,subCategory]) //[category]
+  }, [category,subCategory, search, showSearch]) //[category]
 
   useEffect(()=> {
     sortProduct();
