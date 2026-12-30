@@ -12,11 +12,13 @@ import PlaceOrder from './pages/PlaceOrder'
 import Orders from './pages/Orders'
 import Navbar from './components/Navbar'
 import Footer from './components/Footer';
+import SearchBar from './components/SearchBar';
 
 const App = () => {
   return (
     <div className='app-container'>
       <Navbar />
+      <SearchBar />
       {/* Route setup - Used to switch between different views/pages */}
       <Routes>
           <Route path='/' element={<Home/>} />

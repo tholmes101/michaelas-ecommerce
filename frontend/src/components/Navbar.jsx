@@ -2,9 +2,16 @@ import React, { useState } from "react";
 import { assets } from "../assets/assets";
 import { Link, NavLink } from "react-router-dom";
 import "./Navbar.css";
+import { useContext } from "react";
+import { ShopContext } from "../context/ShopContext";
 
 const Navbar = () => {
   const [visible, setVisible] = useState(false);
+
+  //get the setShowSearch state from the ShopContext
+  const {setShowSearch} = useContext(ShopContext)
+
+
 
   return (
     <div className="navbar">
@@ -37,7 +44,9 @@ const Navbar = () => {
 
       <div className="nav-icons">
         {/* Search Icon */}
-        <img
+
+        {/* When you click the icon, the search bar will appear*/}
+        <img onClick={()=>setShowSearch(true)}
           src={assets.search_icon}
           className="icon"
           alt="Search"

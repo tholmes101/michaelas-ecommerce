@@ -6,6 +6,9 @@ import Title from '../components/Title';
 import ProductItem from '../components/ProductItem';
 
 const Collection = () => {
+  
+  // This will get the products from state in ShopContext +
+  // This is used to show the products searched for from the search bar.
   const { products } = useContext(ShopContext);
 
   const [showFilter, setShowFilter] = useState(false);
